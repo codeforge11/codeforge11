@@ -21,17 +21,28 @@
 
 <h1 align="center">  📊 My GitHub Stats 📊 </h1>
 
-<p align="center">
-    <a href="https://github.com/codeforge11">
-        <img src="https://dos.codeforge11.tech/?user=codeforge11&theme=blue-green" alt="Streak Stats" />
-    </a>
-    <a href="https://github.com/codeforge11">
-        <img src="https://unos.codeforge11.tech/api?username=codeforge11&show_icons=true&theme=blue-green&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged" alt="GitHub Stats" />
-    </a>
-    <a href="https://github.com/codeforge11">
-        <img src="https://unos.codeforge11.tech/api/top-langs/?username=codeforge11&theme=blue-green&layout=compact" alt="Top Languages" />
-    </a>
-</p>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/codeforge11">
+        <img src="https://dos.codeforge11.tech/?user=codeforge11&theme=blue-green" alt="Streak Stats" width="410" />
+      </a>
+      <br />
+      <a href="https://wakatime.com/@f21d1d72-d48f-4c76-8d7d-4781e81e04ec">
+        <img src="https://unos.codeforge11.tech/api/wakatime?username=f21d1d72-d48f-4c76-8d7d-4781e81e04ec&layout=compact&langs_count=8&theme=blue-green" alt="WakaTime Stats" width="410" />
+      </a>
+      <br />
+      <a href="https://github.com/codeforge11">
+        <img src="https://unos.codeforge11.tech/api?username=codeforge11&show_icons=true&theme=blue-green&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged" alt="GitHub Stats" width="410" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/codeforge11">
+        <img src="https://unos.codeforge11.tech/api/top-langs/?username=codeforge11&theme=blue-green&layout=pie" alt="Top Languages" width="340" />
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ![](src/bottom.svg)
